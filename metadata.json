@@ -1,0 +1,6 @@
+{
+  "name": "Smart Rental House Management System",
+  "description": "Full-stack rental house management platform with Owner & Tenant dashboards, property management, search & filtering, smart recommendations, rental requests, and complete Java Spring Boot & MySQL source code suite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
